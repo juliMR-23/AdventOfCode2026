@@ -1,0 +1,12 @@
+#Virtual environment
+AoC-env/
+
+#Cache
+__pycache__/
+
+#Environment variables (the session cookie)
+.env
+
+#Given input, changes depending on the user
+**/input.txt
+
