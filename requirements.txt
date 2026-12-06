@@ -1,0 +1,2 @@
+requests # Download the inputs from Advent of Code (AoC) web page
+python-dotenv #To load variables from .env, in this case, the AoC session cookies 
