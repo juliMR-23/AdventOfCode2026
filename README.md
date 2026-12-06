@@ -7,9 +7,13 @@ The purpose of this repository is to help **setting up your workspace**, downloa
 
 ## Get started
 
-Create a `.env` file in the project root, containing AOC_SESSION=your_session_cookie
+Create a `.env` file in the project root, containing the environment variable AOC_SESSION=your_session_cookie
 
-Once you've logged in to AoC, press F12 to access DevTools on your browser, you can find said cookie in `DevTools>Application>Cookies>https://adventofcode.com>session` copy the value and put it on .env
+Once you've logged in to AoC, press F12 to access the browser's DevTools, go to
+```
+DevTools>Application>Cookies>https://adventofcode.com>session
+```
+copy the cookie value and paste it on `.env`
 
 Now all you need to do is run
 ```
@@ -25,13 +29,12 @@ Once its done you will have **all the available challenge inputs** as text files
 
 # Solving the challenges
 
-This repo will also include my solutions to [this year's AoC](https://adventofcode.com/2026) using Python, for now it only contains the first day challenge solution, I'll be uploading all the others on *december 25th*
+This repo will also include my solutions to [this year's AoC](https://adventofcode.com/2026) using Python, for now it only contains the first day challenge solution, I'll be uploading all others on *december 25th*
 
-> Use `day01/solution.py` as an example, mainly to see how to manage inputs from the .txt
 
 ## **Try creating your own solutions to each problem**
 
-As the AoC creator intended, please don't use AI, the tasks are meant to be solved painstakingly in order to actually learn from them and have a good time programming
+As the AoC creator intended, please don't use AI, the tasks are meant to be solved thoughtfully in order to actually learn from them and have a good time programming
 
-Use these only as a guide, **they might not be the best strategy**, just what I came up; also, the comments on each script may help you understand the problem if you are stuck :)
+Use this project as a **BLUEPRINT**, and the scripts I used to answer as a guide, **they might not be the best strategy**, just what I came up with; also, the comments on each one may help you understand the problem if you are stuck :)
 
