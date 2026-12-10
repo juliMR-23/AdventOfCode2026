@@ -19,13 +19,20 @@ Now all you need to do is run
 ```
     .\init.ps1
 ```
-if you use Windows; for Linux or macOS run `./init.sh` in your terminal
+if you use Windows
+
+For Linux or macOS run this instead
+```
+    chmod +x init.sh
+    source init.sh
+```
 
 > [!NOTE]
 > The init creates a python virtual environment and installs a couple dependencies inside of it, to then download the data directly form AoC's page using your session cookie
 
 Once its done you will have **all the available challenge inputs** as text files **inside your local project**
 
+You can **run the script `all-inputs`** (.ps1 for Windows and .sh for Linux) on your terminal as many times as you want to **keep downloading** the released problem inputs
 
 # Solving the challenges
 
