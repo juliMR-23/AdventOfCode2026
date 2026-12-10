@@ -7,13 +7,13 @@ The purpose of this repository is to help **setting up your workspace**, downloa
 
 ## Get started
 
-Create a `.env` file in the project root, containing the environment variable AOC_SESSION=your_session_cookie
-
-Once you've logged in to AoC, press F12 to access the browser's DevTools, go to
+Create a `.env` file in the project root, containing the environment variable AOC_SESSION, once you've logged in to AoC, press F12 to access the browser's DevTools, go to
 ```
 DevTools>Application>Cookies>https://adventofcode.com>session
 ```
-copy the cookie value and paste it on `.env`
+copy the cookie value and paste it on the `.env` without leading or trailing spaces, for instance `AOC_SESSION=cookie123`
+
+---
 
 Now all you need to do is run
 ```
@@ -27,7 +27,7 @@ For Linux or macOS run this instead
     source init.sh
 ```
 
-> [!NOTE]
+> [!IMPORTANT]
 > The init creates a python virtual environment and installs a couple dependencies inside of it, to then download the data directly form AoC's page using your session cookie
 
 Once its done you will have **all the available challenge inputs** as text files **inside your local project**
@@ -44,4 +44,6 @@ This repo will also include my solutions to [this year's AoC](https://adventofco
 As the AoC creator intended, please don't use AI, the tasks are meant to be solved thoughtfully in order to actually learn from them and have a good time programming
 
 Use this project as a **BLUEPRINT**, and the scripts I used to answer as a guide, **they might not be the best strategy**, just what I came up with; also, the comments on each one may help you understand the problem if you are stuck :)
+
+---
 
