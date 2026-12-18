@@ -28,7 +28,7 @@ For Linux or macOS run this instead
 ```
 
 > [!IMPORTANT]
-> The init creates a python virtual environment and installs a couple dependencies inside of it, to then download the data directly form AoC's page using your session cookie
+> The init creates a python virtual environment and installs a couple dependencies inside of it, to then download the data directly from AoC's page using your session cookie
 
 Once its done you will have **all the available challenge inputs** as text files **inside your local project**
 
